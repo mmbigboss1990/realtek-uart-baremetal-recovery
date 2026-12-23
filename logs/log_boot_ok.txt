@@ -1,0 +1,486 @@
+BI$
+Hello world, 285o!{uni}[WEI][arm64]
+svn:4a613103623ea907 (Dec 28 2018 13:43:11)
+flash_type = 2, secure_type = 2
+b8062204=a5
+HW off: 146
+ABCDE[RPMB]Auth Key is Ready!!! Test Print1 SB2_CTRL_REG_reg=0x0
+Test Print1 SB2_CTRL_REG_reg=0x1
+Test Print1 SB2_CTRL_REG_reg=0x0
+Test Print1 SB2_CPU_FLASH_REGION=0xba20b820
+[go atf]U
+
+U-Boot 2012.07 (Oct 06 2020 - 10:47:51) r-Sync_20200817_135122-406-g42bfe3bfe8d
+
+[ENV] Writing to Factory...
+factory_tarsize = 0x1bb000
+[FAC] factory_save: MMC
+[FAC] Save to eMMC (blk#:0x10000, buf:0x23900000, len:0x1bb200)
+[FAC] Save to eMMC (seq#:0x1ca5, pp:0)
+done
+Factory Address:0x2000000, Size:0x1000000!
+Factory Read Only Address:0x1800000, Size:0x400000!
+[abner] CusApi_env_relocate:32
+[abner]: setenv avb value is from env set
+1://smarttv.json Size: 9538 byte(s).
+can not fount node [support]
+
+set ir data to share memory by json config
+1:/common/irmap/HKFAC_SQY.bin Size: 472 byte(s).
+share memory for irmap <58/494>, 1:/common/irmap/HKFAC_SQY.bin register 58
+irda_select_value1=7-hikeen
+1:/common/irmap/HKSTD.bin Size: 368 byte(s).
+share memory for irmap <103/494>, 1:/common/irmap/HKSTD.bin register 45
+1:/common/irmap/SQY_AE02_NORDMENDE.bin Size: 480 byte(s).
+share memory for irmap <162/494>, 1:/common/irmap/SQY_AE02_NORDMENDE.bin register 59
+1:/common/irmap/HK10D.bin Size: 632 byte(s).
+share memory for irmap <240/494>, 1:/common/irmap/HK10D.bin register 78
+irda_select_value=1-hikeen
+
+set keypad data to share memory by json config
+range = 20
+start = 195
+channel = 0
+function = 549
+multi_function = 28
+share memory for keypad <1/8>, adc0 register 14c3000001 [195..20]
+range = 20
+start = 34
+channel = 0
+function = 139
+multi_function = 139
+share memory for keypad <2/8>, adc0 register 1422000001 [34..20]
+range = 20
+start = 65
+channel = 0
+function = 105
+multi_function = 105
+share memory for keypad <3/8>, adc0 register 1441000001 [65..20]
+range = 10
+start = 100
+channel = 0
+function = 106
+multi_function = 106
+share memory for keypad <4/8>, adc0 register a64000001 [100..10]
+range = 20
+start = 122
+channel = 0
+function = 108
+multi_function = 108
+share memory for keypad <5/8>, adc0 register 147a000001 [122..20]
+range = 20
+start = 163
+channel = 0
+function = 103
+multi_function = 103
+share memory for keypad <6/8>, adc0 register 14a3000001 [163..20]
+range = 20
+start = 0
+channel = 0
+wakeup true
+function = 116
+multi_function = 116
+share memory for keypad <7/8>, adc0 register 1001400000001 [0..20]
+
+initial order config at bootcode by json config
+fenghl -> pre_init_board_backlight
+1://smarttv.json Size: 9538 byte(s).
+fenghl -> backlight_limitation_switch = 0
+fenghl -> OB3352
+fenghl -> backlight_control_ic_type = 0
+fenghl -> board_type = 2851
+change PIN_BL_ADJ 0xb280fea861000107 to 0xb280fea861800107
+change PIN_BL_ADJ 0xb280fea861800107 to 0x9b80fea861800107
+change PIN_BL_ADJ 0x9b80fea861800107 to 0x9b53fea861800107
+readusbfile 0
+led_flash_when_boot_process: 0
+led enum_pin_led_index: 0
+
+set panel data by json config
+1:/common/panel/SQY_CC575PU1L_367_UHD.fw Size: 140 byte(s).
+[abner] get_factory_test:332 readusbfile = 0
+
+(Re)start USB...
+USB0:   ----------- ehci_hcd_init -----------
+#@# ehci_hcd_init(452) ehci mac0
+----------- usb2_crt on(0) -----------
+----------- usb2_crt -----------
+----------- usb2_crt on(1) -----------
+----------- usb2_crt -----------
+[ehci], info, #@# usb2_phy_setting(335) +++ for usbphy setting 20170420
+[ehci], info, #@# usb2_phy_setting(337) ---
+----------- ehci_usb_mac_init -----------
+USB EHCI 1.00
+scanning bus 0 for devices... 2 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+1: Hub,  USB Revision 2.0
+ - u-boot EHCI Host Controller
+ - Class: Hub
+ - PacketSize: 64  Configurations: 1
+ - Vendor: 0x0000  Product 0x0000 Version 1.0
+   Configuration: 1
+   - Interfaces: 1 Self Powered 0mA
+     Interface: 0
+     - Alternate Setting 0, Endpoints: 1
+     - Class Hub
+     - Endpoint 1 In Interrupt MaxPacket 8 Interval 255ms
+
+2: Vendor specific,  USB Revision 2.0
+ - Realtek 802.11n B4C9B93370F0
+ - Class: (from Interface) Vendor specific
+ - PacketSize: 64  Configurations: 1
+ - Vendor: 0x0bda  Product 0xf179 Version 0.0
+   Configuration: 1
+   - Interfaces: 1 Bus Powered Remote Wakeup 500mA
+     Interface: 0
+     - Alternate Setting 0, Endpoints: 3
+     - Class Vendor specific
+     - Endpoint 1 In Bulk MaxPacket 512
+     - Endpoint 2 Out Bulk MaxPacket 512
+     - Endpoint 3 Out Bulk MaxPacket 512
+
+abner file = cus_env_panel.c, func = HK_CusApi_env_setup_panel_parameter, line = 181 boot_lvds_map = -1, boot_lvds_depth = -1
+abner file = cus_env_panel.c, func = HK_CusApi_env_setup_panel_parameter, line = 182 boot_swap_ab = -1
+[heath]T2=50,T3=200,T4=200,T5=40,T6=1200
+abner file = cus_env_panel.c, func = HK_CusApi_env_setup_panel_parameter_from_facro, line = 199 hk_save_to_factory_ro = 0
+file 1:/common/pq/SQY_CC575PU1L_367_UHD_PQ.bin is decompress already
+file 1:/common/pq/SQY_CC575PU1L_367_UHD_OSD.bin is decompress already
+file 1:/common/pq/SQY_CC575PU1L_367_UHD_HDR.bin is decompress already
+default pq file tmp/factory/bin_panel/PanelParam/vip_default_pq.bin exsit!
+
+<<<<<<Panel: SQY_CC575PU1L_367_UHD>>>>>>>>
+
+<<<<<<parameter_len: 140 >>>>>>>>
+logbuf fifo[0] [buffer=1ca0e000], [size=10000]
+logbuf fifo[1] [buffer=1ca1e000], [size=2000]
+logbuf fifo[2] [buffer=1ca20000], [size=10000]
+logbuf fifo[3] [buffer=1ca30000], [size=10000]
+logbuf fifo[4] [buffer=1ca40000], [size=10000]
+logbuf fifo[5] [buffer=1ca50000], [size=20000]
+logbuf fifo[6] [buffer=1ca70000], [size=10000]
+------------parse tmp/factory/vsc_resource.xml ok!
+------------parse tmp/factory/throttle_resource.xml ok!
+------------parse tmp/factory/cpu_resource.xml ok!
+
+board_init_r board.c 2045 -- (0) key=0xd
+board_init_r board.c 2045 -- (1) key=0xd
+board_init_r board.c 2045 -- (2) key=0xd
+board_init_r board.c 2045 -- (3) key=0xd
+board_init_r board.c 2045 -- (4) key=0xd
+panel initialize....
+panel_init_1st 0529_1022
+------------- TCON HTPDN Pull Low [99]
+------------- TCON HTPDN Pull Low status [32000005]
+den_h_start=280, den_h_end=4120
+=== panel_vby1_tx_phy ====== Panel Index : 2 ===
+[TCON]No demand of TCON(outputgamma,valc,OD,demura) setting.
+In:    serial
+Out:   serial
+Err:   serial
+Net:   r8168: REALTEK RTL8168 @0x18016000
+wov state=0
+Hit Esc or Tab key to enter console mode or rescue linux:  0
+
+------------can't find tmp/factory/recovery
+
+------------We will Enter Recovery Rescue
+Watchdog: Disabled
+longqi 16:, offset:0x1cdffbe00, size=0x4000000 mount_point=/smarttv filesystem=vfat partname=smarttv type=bz2!
+
+
+SEC_FEATURE_SUPPORT=0x00000055.
+TRIM mode
+
+erasing...... (start=0x00000000
+
+Press Enter Key
+factory_tarsize = 0x1bb200
+[FAC] factory_save: MMC
+[FAC] Save to eMMC (blk#:0x14000, buf:0x23900000, len:0x1bb400)
+[FAC] Save to eMMC (seq#:0x1ca6, pp:1)
+in TAB ------------can't find tmp/factory/recovery
+
+** Invalid boot device **
+ac_on_update_mac_address:3073
+
+ac_on_update_mac_address
+ac_on_update_CI_key:3357
+cikey.bin exist! No need CI key again!
+ac_on_update_hdcp_key:3236
+Error: reading boot sector
+first_HDCP:
+reading hdcpwrited.used
+Error: reading boot sector
+hdcp_file_name=HDCP/
+reading HDCP/
+Error: reading boot sector
+read HDCP file fail
+ac_on_update_hdcp_key22:3296
+Error: reading boot sector
+first_HDCP:
+reading hdcp2writed.used
+Error: reading boot sector
+hdcp_file_name=HDCP2/
+reading HDCP2/
+Error: reading boot sector
+read HDCP2 file fail
+ac_on_update_SN_key:3428
+Error: reading boot sector
+first_SnKey:
+reading snkey.used
+Error: reading boot sector
+snkey_file_name=SnPlusKey/
+reading SnPlusKey/
+Error: reading boot sector
+file_fat_read failed!!!!!
+[abner] check_usb_into_factory_mode:2018  check_usb_into_factory_mode
+
+** Invalid boot device **
+stopping USB..
+----------- usb2_crt on(0) -----------
+----------- usb2_crt -----------
+abner hikeen_boot_update_mode = 0, hikeen_boot_power_update = 0, boot_mode = 1
+install image msg = tv_system=NULL imgfile_pattern=install_2851.img
+
+get header done
+decrypt header size 16...
+#############################
+# Dump Rescue header:
+#   magic = 0x6331beef
+#   size  = 0x00e34051 (include header)
+#############################
+#############################
+# Enter Rescue Linux:
+#   secure_mode = 3
+#   compressed  = 1
+#   block_no    = 0x00001000
+#   size_bytes  = 0x00e34051
+#   target_addr = 0x00108000
+#############################
+read done
+to decrypt...
+decrypt rescue successful
+sw sha256 ret 0
+start decompress rescue ... done
+Start Linux at 0x108000 ...
+iso_pwm_freq_hz = 2
+ISO PWM no DClk Source
+rtk_hw_get_divider M_best:3 N_best:3307 freq:200 totalcnt:509 duty_max:255
+M = 0x3
+N = 0xceb
+PCB_PIN_TYPE_ISO_PWM
+Kernel command line: androidboot.console=ttyS1 console=ttyS1,115200 androidboot.dtbo_idx=0 bufsize=80000  envp=cd71c wdt=<NULL>  androidboot.selinux=permissive flashtype=emmc mmcparts=rtkemmc:3375087k,1572864k(/system),209716k(/data),281808k(/cache),16384k(/res),286720k(/vendor),1024k(/persist),1024k(/misc),1024k(/dummy),131072k(/optee_armtz),32768k(/boot),32768k(/recovery),8192k(/dtbo),204800k(/product),16384k(/tvconfigs),1024k(/vbmeta),4096k(/wov),65536k(/smarttv) root=/dev/mmcblk0p1 rootfstype=ext4  rootwait bootcode_git_version=Sync_20200817_135122-406-g42bfe3bfe8d no_console_suspend loglevel=4 earlyprintk ac_on chip=RTD285OA0 androidboot.serialno=102030405060 irda=1-hikeen irda_powerup=74,221,189,16e,2f5,2f6 irda1=7-hikeen dvfs_low=0xC6 dvfs_high=0xFD rtk_rcs=0x15f80000 ir_table=0x1ffff000 kbd_tbl=0x1fffff78
+
+[WARNING] NOT NORMAL BOOTING FOW,  SKIP CHECKING BISR FLOW!
+Starting kernel ...
+Reset ethernet/disable interrupt/flush cache...
+bootargs=androidboot.console=ttyS1 console=ttyS1,115200 androidboot.dtbo_idx=0 bufsize=80000  envp=cd71c wdt=<NULL>  androidboot.selinux=permissive flashtype=emmc mmcparts=rtkemmc:3375087k,1572864k(/system),209716k(/data),281808k(/cache),16384k(/res),286720k(/vendor),1024k(/persist),1024k(/misc),1024k(/dummy),131072k(/optee_armtz),32768k(/boot),32768k(/recovery),8192k(/dtbo),204800k(/product),16384k(/tvconfigs),1024k(/vbmeta),4096k(/wov),65536k(/smarttv) root=/dev/mmcblk0p1 rootfstype=ext4  rootwait bootcode_git_version=Sync_20200817_135122-406-g42bfe3bfe8d no_console_suspend loglevel=4 earlyprintk ac_on chip=RTD285OA0 androidboot.serialno=102030405060 irda=1-hikeen irda_powerup=74,221,189,16e,2f5,2f6 irda1=7-hikeen dvfs_low=0xC6 dvfs_high=0xFD rtk_rcs=0x15f80000 ir_table=0x1ffff000 kbd_tbl=0x1fffff78
+boot_jump_linux (0x0,0x1394,0xc971c, entry:108000)
+[    0.000000] 00:00:00.000 (0)-0000    [DCMT] [dc_mt_early_init] finished!
+[    0.000000] 00:00:00.000 (0)-0000    GICv3: dist_base:fd000000
+[    0.000029] 00:00:00.000 (0)-0000    rtk_arm_wrapper_init 686 error
+[    0.769025] 00:00:00.766 (0)-0030    [EMMC] set ds 9
+[    0.773880] 00:00:00.771 (0)-0030    mmc0: ds tuning susccess
+[    1.400705] 00:00:01.398 (0)-0001    mtdoops: mtd device (mtddev=name/number) must be supplied
+[    1.416180] 00:00:01.413 (0)-0001    [jason] do_user_initcalls_setup
+[    1.423389] 00:00:01.421 (0)-0001    [DCMT] DCMT use default range for ACPU1!
+[    1.430438] 00:00:01.428 (0)-0001    [DCMT] DCMT use default range for VCPU1!
+[    1.437538] 00:00:01.435 (0)-0001    [DCMT] [dc_mt_monitor_init] finished!
+[    1.444343] 00:00:01.442 (0)-0001    [DCMT] [dc_mt_module_init] finished!
+[    1.451108] 00:00:01.448 (0)-0001    [DCMT] [dc_mt_irq_init] finished!
+[    1.502166] 00:00:01.499 (0)-0001    [se_probe]get irq = 17
+[    1.508091] 00:00:01.505 (0)-0001    [gdma_probe]get irq = 13
+[    1.543631] 00:00:01.541 (0)-0001    [SPI] spi_virt_base = e1000000
+[    1.713317] 00:00:01.711 (0)-0001    selinux: SELinux:  Could not stat /dev/block: No such file or directory.
+[    1.713317]
+[    1.725392] 00:00:01.723 (0)-0001    init: waitid failed: No child processes
+[    1.748850] 00:00:01.746 (3)-0085    ueventd: Unable to read config file '/vendor/ueventd.rc': open() failed: No such file or directory
+[    1.761186] 00:00:01.758 (3)-0085    ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+[    1.773296] 00:00:01.771 (3)-0085    ueventd: Unable to read config file '/ueventd.unknown.rc': open() failed: No such file or directory
+[    1.918786] 00:00:01.916 (0)-0001    [jason] user_initcalls_setup
+[    1.925150] 00:00:01.922 (0)-0001    fail: get PCB parameter (PIN_USB_5V_EN1)
+[    2.033904] 00:00:02.031 (0)-0001    fail: get PCB parameter (PIN_USB_5V_EN1)
+[    2.041196] 00:00:02.038 (0)-0001    [jason] user_initcalls_setup
+[    2.117558] 00:00:02.115 (0)-0001    [jason] user_initcalls_setup
+[    2.130392] 00:00:02.128 (2)-0091    healthd: Could not open /sys/class/power_supply
+/ # RTK loader 1.0.2 is firing....
+Load fstab from /etc/recovery.fstab
+dev_node:/dev/block/mmcblk0p1
+  fs_type:ext4
+  mount_path:/system_root/system
+  opt:ro
+dev_node:/dev/block/mmcblk0p2
+  fs_type:ext4
+  mount_path:/data
+  opt:nosuid,nodev,noatime,barrier=1,data=ordered,noauto_da_alloc
+dev_node:/dev/block/mmcblk0p3
+  fs_type:ext4
+  mount_path:/cache
+  opt:nosuid,nodev,noatime,barrier=1,data=ordered
+Found /cache partition....continue mount
+dev_node:/dev/block/mmcblk0p4
+  fs_type:ext4
+  mount_path:/recovery
+  opt:nosuid,nodev
+Found /recovery partition...continue mount
+Mounting /recovery with read-only
+dev_node:/dev/block/mmcblk0p7
+  fs_type:emmc
+  mount_path:/misc
+  opt:defaults
+Load property from /recovery/default.prop
+libc: Unable to set property "smarttv.open.hotelmode " to "  1": error code: 0x10
+Failed to set property smarttv.open.hotelmode  :   1
+libc: Unable to set property "persist.sys.hotel.mode.switch " to " 0": error code: 0x10
+Failed to set property persist.sys.hotel.mode.switch  :  0
+libc: Unable to set property "persist.sys.lock.menu.switch " to " 0": error code: 0x10
+Failed to set property persist.sys.lock.menu.switch  :  0
+libc: Unable to set property "persist.sys.keypad.lock.switch " to " 0": error code: 0x10
+Failed to set property persist.sys.keypad.lock.switch  :  0
+libc: Unable to set property "persist.sys.source.switch " to " 0": error code: 0x10
+Failed to set property persist.sys.source.switch  :  0
+libc: Unable to set property "persist.sys.default.source " to " 0": error code: 0x10
+Failed to set property persist.sys.default.source  :  0
+libc: Unable to set property "persist.sys.poweronchannel " to " 0": error code: 0x10
+Failed to set property persist.sys.poweronchannel  :  0
+libc: Unable to set property "persist.sys.password " to " 0000": error code: 0x10
+Failed to set property persist.sys.password  :  0000
+libc: Unable to set property "persist.sys.password.super " to " 8888": error code: 0x10
+Failed to set property persist.sys.password.super  :  8888
+libc: Unable to set property "smarttv.open.atv " to " 1": error code: 0x10
+Failed to set property smarttv.open.atv  :  1
+libc: Unable to set property "smarttv.open.dvbc " to "2": error code: 0x10
+Failed to set property smarttv.open.dvbc  : 2
+libc: Unable to set property "smarttv.open.dvbs " to "3": error code: 0x10
+Failed to set property smarttv.open.dvbs  : 3
+libc: Unable to set property "smarttv.open.dvbt " to "4": error code: 0x10
+Failed to set property smarttv.open.dvbt  : 4
+libc: Unable to set property "smarttv.open.av " to "5": error code: 0x10
+Failed to set property smarttv.open.av  : 5
+libc: Unable to set property "smarttv.open.ypbpr " to "6": error code: 0x10
+Failed to set property smarttv.open.ypbpr  : 6
+libc: Unable to set property "smarttv.open.hdmi1 " to "7": error code: 0x10
+Failed to set property smarttv.open.hdmi1  : 7
+libc: Unable to set property "smarttv.open.hdmi2 " to "8": error code: 0x10
+Failed to set property smarttv.open.hdmi2  : 8
+libc: Unable to set property "smarttv.open.hdmi3 " to "9": error code: 0x10
+Failed to set property smarttv.open.hdmi3  : 9
+libc: Unable to set property "smarttv.open.hdmi4 " to "0": error code: 0x10
+Failed to set property smarttv.open.hdmi4  : 0
+libc: Unable to set property "smarttv.open.vga " to "10": error code: 0x10
+Failed to set property smarttv.open.vga  : 10
+libc: Unable to set property "smarttv.open.fastreset " to " 1": error code: 0x10
+Failed to set property smarttv.open.fastreset  :  1
+libc: Unable to set property "persist.sys.volumelock " to "false": error code: 0x10
+Failed to set property persist.sys.volumelock  : false
+libc: Unable to set property "persist.sys.volumelockvalue " to "100": error code: 0x10
+Failed to set property persist.sys.volumelockvalue  : 100
+libc: Unable to set property "persist.sys.ota_way " to " Fota": error code: 0x10
+Failed to set property persist.sys.ota_way  :  Fota
+libc: Unable to set property "persist.sys.current_input " to " default_launcher": error code: 0x10
+Failed to set property persist.sys.current_input  :  default_launcher
+libc: Unable to set property "smarttv.open.colorkey " to " 1": error code: 0x10
+Failed to set property smarttv.open.colorkey  :  1
+libc: Unable to set property "ro.product.first_api_level" to "28": error code: 0xb
+Failed to set property ro.product.first_api_level : 28
+libc: Unable to set property "ro.board.platform" to "rtd285o": error code: 0xb
+Failed to set property ro.board.platform : rtd285o
+
+/ # Load 250 property from file
+check OTA command from BCB
+Boot command: boot-recoveryFind OTA command, start Android recovery
+Copy and chmod /recovery/recovery to /sbin/recovery
+Copy key file /recovery/keys to /res/keys
+First 10 bytes for recovery key are :{64,0xc926ad21,{1795
+=================================================
+=================================================
+=================================================
+umount cache
+umount recovery
+
+/ #
+/ # Hotplug got one USB Hotplug of "Add" from port "1-3".
+
+/ #
+/ # mmc part
+/bin/sh: mmc: not found
+/ # cat
+^C
+/ # cat /proc/partitions
+major minor  #blocks  name
+
+   1        0      16384 ram0
+   1        1      16384 ram1
+   1        2      16384 ram2
+   1        3      16384 ram3
+   1        4      16384 ram4
+   1        5      16384 ram5
+   1        6      16384 ram6
+   1        7      16384 ram7
+   1        8      16384 ram8
+   1        9      16384 ram9
+   1       10      16384 ram10
+   1       11      16384 ram11
+   1       12      16384 ram12
+   1       13      16384 ram13
+   1       14      16384 ram14
+   1       15      16384 ram15
+ 179        0    7634944 mmcblk0
+ 179        1    1572864 mmcblk0p1
+ 179        2    4404020 mmcblk0p2
+ 179        3     281808 mmcblk0p3
+ 179        4      16384 mmcblk0p4
+ 179        5     286720 mmcblk0p5
+ 179        6       1024 mmcblk0p6
+ 179        7       1024 mmcblk0p7
+ 179        8       1024 mmcblk0p8
+ 179        9     131072 mmcblk0p9
+ 179       10      32768 mmcblk0p10
+ 179       11      32768 mmcblk0p11
+ 179       12       8192 mmcblk0p12
+ 179       13     204800 mmcblk0p13
+ 179       14      16384 mmcblk0p14
+ 179       15       1024 mmcblk0p15
+ 259        0       4096 mmcblk0p16
+ 259        1      65536 mmcblk0p17
+ 179       48       4096 mmcblk0rpmb
+ 179       32       4096 mmcblk0boot1
+ 179       16       4096 mmcblk0boot0
+/ # ls -al /dev/block/by-name/
+total 0
+drwxr-xr-x    2 0        0              380 Jan  1 00:00 .
+drwxr-xr-x    4 0        0              980 Jan  1 00:00 ..
+lrwxrwxrwx    1 0        0               21 Jan  1 00:00 boot -> /dev/block/mmcblk0p10
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 cache -> /dev/block/mmcblk0p3
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 data -> /dev/block/mmcblk0p2
+lrwxrwxrwx    1 0        0               21 Jan  1 00:00 dtbo -> /dev/block/mmcblk0p12
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 dummy -> /dev/block/mmcblk0p8
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 misc -> /dev/block/mmcblk0p7
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 optee_armtz -> /dev/block/mmcblk0p9
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 persist -> /dev/block/mmcblk0p6
+lrwxrwxrwx    1 0        0               21 Jan  1 00:00 product -> /dev/block/mmcblk0p13
+lrwxrwxrwx    1 0        0               21 Jan  1 00:00 recovery -> /dev/block/mmcblk0p11
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 res -> /dev/block/mmcblk0p4
+lrwxrwxrwx    1 0        0               21 Jan  1 00:00 smarttv -> /dev/block/mmcblk0p17
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 system -> /dev/block/mmcblk0p1
+lrwxrwxrwx    1 0        0               21 Jan  1 00:00 tvconfigs -> /dev/block/mmcblk0p14
+lrwxrwxrwx    1 0        0               21 Jan  1 00:00 vbmeta -> /dev/block/mmcblk0p15
+lrwxrwxrwx    1 0        0               20 Jan  1 00:00 vendor -> /dev/block/mmcblk0p5
+lrwxrwxrwx    1 0        0               21 Jan  1 00:00 wov -> /dev/block/mmcblk0p16
+/ # dd if=/dev/zero of=dev/block/mmcblk07 bs=1024 count=1024
+1024+0 records in
+1024+0 records out
+1048576 bytes (1.0MB) copied, 0.009882 seconds, 101.2MB/s
+/ # dd if=/dev/zero of=dev/block/mmcblk0p7 bs=1024 count=1024
+1024+0 records in
+1024+0 records out
+1048576 bytes (1.0MB) copied, 0.131189 seconds, 7.6MB/s
+/ # dd if=/dev/zero of=dev/block/mmcblk0p3 bs=1048576 count=10
+10+0 records in
+10+0 records out
+10485760 bytes (10.0MB) copied, 0.342273 seconds, 29.2MB/s
+/ # dd if=/dev/zero of=dev/block/mmcblk0p2 bs=1048576 count=10
+10+0 records in
+10+0 records out
+10485760 bytes (10.0MB) copied, 0.350266 seconds, 28.5MB/s
+/ #
